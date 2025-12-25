@@ -1,0 +1,480 @@
+{
+  "metadata": {
+    "source_file": "D:\\LLM\\1.OCR模型调研对比\\Gemini3模型解析BBVA JUN-JUL真实1-MSN20251016154.md",
+    "processed_at": "2025-12-25T15:15:14.173167",
+    "model_used": "gemini-api",
+    "total_pages": 9
+  },
+  "document_type": "bank_statement",
+  "content": {
+    "sections": [
+      {
+        "section_type": "page_metadata",
+        "title": "页面元数据",
+        "data": {
+          "pages": [
+            {
+              "page_number": "2",
+              "total_pages": "9",
+              "account_number": "2960296619",
+              "client_number": "25527031"
+            },
+            {
+              "page_number": "3",
+              "total_pages": "9",
+              "account_number": "2960296619",
+              "client_number": "25527031"
+            },
+            {
+              "page_number": "4",
+              "total_pages": "9",
+              "account_number": "2960296619",
+              "client_number": "25527031"
+            }
+          ]
+        }
+      },
+      {
+        "section_type": "header",
+        "title": "账户基本信息",
+        "data": {
+          "cliente": "ALMA RUTH CORONA HUERTA",
+          "domicilio": "JUAREZ 9 CIHUATLAN CIHUATLAN JAL MEXICO CP 48970",
+          "periodo": "DEL 21/06/2025 AL 20/07/2025",
+          "fecha_corte": "20/07/2025",
+          "rfc": "COHA6807084R9",
+          "cuenta_clabe": "012 341 02960296619 9",
+          "sucursal": {
+            "id": "5389",
+            "nombre": "CIHUATLAN",
+            "direccion": "ALVARO OBREGON 26 COL. CENTRO MEX JA",
+            "plaza": "CIHUATLAN",
+            "telefono": "6890000"
+          }
+        }
+      },
+      {
+        "section_type": "financial_summary",
+        "title": "Información Financiera",
+        "data": {
+          "moneda": "MONEDA NACIONAL",
+          "rendimiento": {
+            "saldo_promedio": "25,995.51",
+            "dias_del_periodo": "30",
+            "tasa_bruta_anual": "0.000",
+            "saldo_promedio_gravable": "0.00",
+            "intereses_a_favor": "0.00",
+            "isr_retenido": "0.00"
+          },
+          "comportamiento": {
+            "saldo_anterior": "12,383.20",
+            "depositos_abonos": {
+              "cantidad": "5",
+              "monto": "233,768.72"
+            },
+            "retiros_cargos": {
+              "cantidad": "30",
+              "monto": "139,769.27"
+            },
+            "saldo_final": "106,382.65",
+            "saldo_promedio_minimo_mensual": "1,000.00"
+          },
+          "comisiones": {
+            "cheques_pagados": "0.00",
+            "manejo_de_cuenta": "0.00",
+            "total_comisiones": "0.00",
+            "cargos_objetados": "0.00",
+            "abonos_objetados": "0.00"
+          },
+          "otros_productos": {
+            "contrato": "N/A",
+            "producto": "N/A",
+            "tasa_interes_anual": "N/A",
+            "gat_nominal": "N/A",
+            "gat_real": "N/A",
+            "total_comisiones": "N/A"
+          },
+          "apartados": {
+            "total_apartados": "02",
+            "saldo_global": "5,000.00"
+          }
+        }
+      },
+      {
+        "section_type": "transactions",
+        "title": "Detalle de Movimientos Realizados",
+        "data": {
+          "transactions": [
+            {
+              "fecha_operacion": "21/JUN",
+              "fecha_liquidacion": "23/JUN",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUN21 11:25 BBVA 9340 FOLIO:8584",
+              "referencia": "******6929",
+              "cargo": "7,200.00",
+              "abono": null,
+              "saldo_operacion": "5,183.20",
+              "saldo_liquidacion": "12,383.20"
+            },
+            {
+              "fecha_operacion": "24/JUN",
+              "fecha_liquidacion": "24/JUN",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "9775061378",
+              "cargo": "500.00",
+              "abono": null,
+              "saldo_operacion": "4,683.20",
+              "saldo_liquidacion": "4,683.20"
+            },
+            {
+              "fecha_operacion": "26/JUN",
+              "fecha_liquidacion": "26/JUN",
+              "descripcion": "SPEI RECIBIDOSANTANDER 5292262PAGO ALMA RUTH CORONA HUERTA 00014811655024495195 20250626400140BET0000452922620 AS INTERMODAL SA DE CV",
+              "referencia": "0160544179 014",
+              "cargo": null,
+              "abono": "24,360.00",
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "26/JUN",
+              "fecha_liquidacion": "26/JUN",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "9955027492",
+              "cargo": "4,000.00",
+              "abono": null,
+              "saldo_operacion": "25,043.20",
+              "saldo_liquidacion": "25,043.20"
+            },
+            {
+              "fecha_operacion": "27/JUN",
+              "fecha_liquidacion": "27/JUN",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUN27 10:24 BBVA 9340 FOLIO:1557",
+              "referencia": "******6929",
+              "cargo": "12,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "27/JUN",
+              "fecha_liquidacion": "27/JUN",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "0018961449",
+              "cargo": "3,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "27/JUN",
+              "fecha_liquidacion": "27/JUN",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "0035796705",
+              "cargo": "300.00",
+              "abono": null,
+              "saldo_operacion": "9,743.20",
+              "saldo_liquidacion": "9,743.20"
+            },
+            {
+              "fecha_operacion": "28/JUN",
+              "fecha_liquidacion": "30/JUN",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUN28 09:10 BBVA 6728 FOLIO:1767",
+              "referencia": "******6929",
+              "cargo": "1,700.00",
+              "abono": null,
+              "saldo_operacion": "8,043.20",
+              "saldo_liquidacion": "9,743.20"
+            },
+            {
+              "fecha_operacion": "02/JUL",
+              "fecha_liquidacion": "02/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1500027883 letra carro",
+              "referencia": "0053895165",
+              "cargo": "1,500.00",
+              "abono": null,
+              "saldo_operacion": "6,543.20",
+              "saldo_liquidacion": "6,543.20"
+            },
+            {
+              "fecha_operacion": "03/JUL",
+              "fecha_liquidacion": "03/JUL",
+              "descripcion": "SPEI RECIBIDOSANTANDER 4039985PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250703400140BET0000440399850 AS INTERMODAL SA DE CV",
+              "referencia": "0198888927 014",
+              "cargo": null,
+              "abono": "24,360.00",
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "03/JUL",
+              "fecha_liquidacion": "03/JUL",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "0529581740",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "03/JUL",
+              "fecha_liquidacion": "03/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL03 11:07 BBVA 4990 FOLIO:9573",
+              "referencia": "******6929",
+              "cargo": "7,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "03/JUL",
+              "fecha_liquidacion": "03/JUL",
+              "descripcion": "SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507030050050219 Jose Luis Aguilar",
+              "referencia": "0050050219 137",
+              "cargo": "2,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "03/JUL",
+              "fecha_liquidacion": "03/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1503166940 xx",
+              "referencia": "0036446594",
+              "cargo": "2,500.00",
+              "abono": null,
+              "saldo_operacion": "18,403.20",
+              "saldo_liquidacion": "18,403.20"
+            },
+            {
+              "fecha_operacion": "04/JUL",
+              "fecha_liquidacion": "04/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL04 12:29 BBVA C516 FOLIO:3411",
+              "referencia": "******6929",
+              "cargo": "11,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "04/JUL",
+              "fecha_liquidacion": "04/JUL",
+              "descripcion": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "referencia": "0628715706",
+              "cargo": "634.27",
+              "abono": null,
+              "saldo_operacion": "6,768.93",
+              "saldo_liquidacion": "6,768.93"
+            },
+            {
+              "fecha_operacion": "06/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1189291784 viaje",
+              "referencia": "0072273083",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "06/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1500027883 Tatis",
+              "referencia": "0076733790",
+              "cargo": "535.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "06/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507070066119322 Jose Luis Aguilar",
+              "referencia": "0066119322 137",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": "4,233.93",
+              "saldo_liquidacion": "6,768.93"
+            },
+            {
+              "fecha_operacion": "07/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "PAGO DE NOMINA 0000300047226CP000101400",
+              "referencia": "148247",
+              "cargo": null,
+              "abono": "49,618.72",
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "07/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1523845844 Transf a JOSE ROBE",
+              "referencia": "0068200392",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "07/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL07 15:01 BBVA 4990 FOLIO:1760",
+              "referencia": "******6929",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "07/JUL",
+              "fecha_liquidacion": "07/JUL",
+              "descripcion": "SPEI ENVIADO BANAMEX 0906250xx 00002385701804309013 MBAN01002507070069476101",
+              "referencia": "0069476101 002",
+              "cargo": "20,000.00",
+              "abono": null,
+              "saldo_operacion": "31,852.65",
+              "saldo_liquidacion": "31,852.65"
+            },
+            {
+              "fecha_operacion": "08/JUL",
+              "fecha_liquidacion": "08/JUL",
+              "descripcion": "Luis Alberto Corona Huerta SPEI ENVIADO BANORTE 0906250xx 00004189143112330074 MBAN01002507080072879181",
+              "referencia": "0072879181 072",
+              "cargo": "23,000.00",
+              "abono": null,
+              "saldo_operacion": "8,852.65",
+              "saldo_liquidacion": "8,852.65"
+            },
+            {
+              "fecha_operacion": "09/JUL",
+              "fecha_liquidacion": "09/JUL",
+              "descripcion": "Alma SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507090076354176",
+              "referencia": "0076354176 137",
+              "cargo": "1,400.00",
+              "abono": null,
+              "saldo_operacion": "7,452.65",
+              "saldo_liquidacion": "7,452.65"
+            },
+            {
+              "fecha_operacion": "10/JUL",
+              "fecha_liquidacion": "10/JUL",
+              "descripcion": "Jose Luis Aguilar SPEI RECIBIDOSANTANDER 6274788PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250710400140BET0000462747880 AS INTERMODAL SA DE CV",
+              "referencia": "0134052632 014",
+              "cargo": null,
+              "abono": "24,940.00",
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "10/JUL",
+              "fecha_liquidacion": "10/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL10 20:05 BBVA E934 FOLIO:6021",
+              "referencia": "******6929",
+              "cargo": "3,200.00",
+              "abono": null,
+              "saldo_operacion": "29,192.65",
+              "saldo_liquidacion": "29,192.65"
+            },
+            {
+              "fecha_operacion": "11/JUL",
+              "fecha_liquidacion": "11/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1189291784 xx",
+              "referencia": "0078027605",
+              "cargo": "600.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "11/JUL",
+              "fecha_liquidacion": "11/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL11 21:00 BBVA 9340 FOLIO:8887",
+              "referencia": "******6929",
+              "cargo": "11,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "11/JUL",
+              "fecha_liquidacion": "14/JUL",
+              "descripcion": "RETIRO SIN TARJETA",
+              "referencia": "******6929",
+              "cargo": "1,000.00",
+              "abono": null,
+              "saldo_operacion": "16,592.65",
+              "saldo_liquidacion": "17,592.65"
+            },
+            {
+              "fecha_operacion": "17/JUL",
+              "fecha_liquidacion": "17/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL17 12:46 BBVA 9340 FOLIO:1908",
+              "referencia": "******6929",
+              "cargo": "1,200.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "17/JUL",
+              "fecha_liquidacion": "17/JUL",
+              "descripcion": "SPEI RECIBIDOSANTANDER 8409055PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250717400140BET0000484090550 AS INTERMODAL SA DE CV",
+              "referencia": "0174950212 014",
+              "cargo": null,
+              "abono": "110,490.00",
+              "saldo_operacion": "125,882.65",
+              "saldo_liquidacion": "125,882.65"
+            },
+            {
+              "fecha_operacion": "18/JUL",
+              "fecha_liquidacion": "18/JUL",
+              "descripcion": "RETIRO CAJERO AUTOMATICO JUL18 10:23 BBVA 7690 FOLIO:3685",
+              "referencia": "******6929",
+              "cargo": "12,000.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "18/JUL",
+              "fecha_liquidacion": "18/JUL",
+              "descripcion": "SPEI ENVIADO BANAMEX 0906250xx 00002385701804309013 MBAN01002507180070127319 Luis Alberto Corona Huerta",
+              "referencia": "0070127319 002",
+              "cargo": "5,500.00",
+              "abono": null,
+              "saldo_operacion": null,
+              "saldo_liquidacion": null
+            },
+            {
+              "fecha_operacion": "18/JUL",
+              "fecha_liquidacion": "18/JUL",
+              "descripcion": "PAGO CUENTA DE TERCERO BNET 1500027883 xx",
+              "referencia": "0049205837",
+              "cargo": "2,000.00",
+              "abono": null,
+              "saldo_operacion": "106,382.65",
+              "saldo_liquidacion": "106,382.65"
+            }
+          ]
+        }
+      },
+      {
+        "section_type": "summary",
+        "title": "Total de Movimientos",
+        "data": {
+          "total_importe_cargos": "139,769.27",
+          "total_movimientos_cargos": "30",
+          "total_importe_abonos": "233,768.72",
+          "total_movimientos_abonos": "5"
+        }
+      },
+      {
+        "section_type": "footer",
+        "title": "Información Adicional",
+        "data": {
+          "legal_text": "La GAT Real es el rendimiento que obtendría después de descontar la inflación estimada BBVA MEXICO, S.A., INSTITUCION DE BANCA MULTIPLE, GRUPO FINANCIERO BBVA MEXICO Av. Paseo de la Reforma 510, Col. Juárez, Alcaldía Cuauhtémoc; C.P. 06600, Ciudad de México, México R.F.C. BBA830831LJ2 Le informamos que puede consultar, en cualquier momento, el contrato correspondiente a esta cuenta en nuestra página de internet https://www.bbva.mx, en el apartado del producto contratado."
+        }
+      }
+    ]
+  }
+}

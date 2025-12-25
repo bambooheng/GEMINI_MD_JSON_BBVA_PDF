@@ -1,0 +1,505 @@
+{
+  "metadata": {
+    "source_file": "D:\\LLM\\1.OCR模型调研对比\\Gemini3模型解析BBVA JUN-JUL真实1-MSN20251016154.md",
+    "processed_at": "2025-12-25T15:40:32.791556",
+    "model_used": "gemini-api",
+    "total_pages": 9
+  },
+  "document_type": "bank_statement",
+  "content": {
+    "sections": [
+      {
+        "section_type": "page_metadata",
+        "data": {
+          "pages": [
+            {
+              "page_number": "2",
+              "total_pages": "9",
+              "document_title": "Estado de Cuenta",
+              "product_name": "TARJETA BASICA BBVA"
+            },
+            {
+              "page_number": "3",
+              "total_pages": "9",
+              "document_title": "Estado de Cuenta",
+              "product_name": "TARJETA BASICA BBVA"
+            },
+            {
+              "page_number": "4",
+              "total_pages": "9",
+              "document_title": "Estado de Cuenta",
+              "product_name": "TARJETA BASICA BBVA"
+            }
+          ]
+        }
+      },
+      {
+        "section_type": "header",
+        "data": {
+          "institution": "BBVA",
+          "client_info": {
+            "name": "ALMA RUTH CORONA HUERTA",
+            "address": "JUAREZ 9 CIHUATLAN CIHUATLAN JAL MEXICO CP 48970"
+          },
+          "account_summary": {
+            "period": "DEL 21/06/2025 AL 20/07/2025",
+            "cutoff_date": "20/07/2025",
+            "account_number": "2960296619",
+            "client_number": "25527031",
+            "rfc": "COHA6807084R9",
+            "clabe": "012 341 02960296619 9"
+          },
+          "branch_info": {
+            "branch_id": "5389",
+            "branch_name": "CIHUATLAN",
+            "address": "ALVARO OBREGON 26 COL. CENTRO MEX JA",
+            "plaza": "CIHUATLAN",
+            "telephone": "6890000"
+          }
+        }
+      },
+      {
+        "section_type": "financial_summary",
+        "title": "Información Financiera",
+        "data": {
+          "currency": "MONEDA NACIONAL",
+          "performance": {
+            "average_balance": "25,995.51",
+            "period_days": "30",
+            "annual_gross_rate_percentage": "0.000",
+            "taxable_average_balance": "0.00",
+            "interest_in_favor": "0.00",
+            "isr_withheld": "0.00"
+          },
+          "behavior": {
+            "previous_balance": "12,383.20",
+            "deposits_credits_count": "5",
+            "deposits_credits_amount": "233,768.72",
+            "withdrawals_charges_count": "30",
+            "withdrawals_charges_amount": "139,769.27",
+            "final_balance": "106,382.65",
+            "minimum_monthly_average_balance": "1,000.00"
+          }
+        }
+      },
+      {
+        "section_type": "commissions",
+        "data": {
+          "paid_checks": {
+            "count": "0",
+            "amount": "0.00"
+          },
+          "account_management": "0.00",
+          "total_commissions": "0.00",
+          "objected_charges": {
+            "count": "0",
+            "amount": "0.00"
+          },
+          "objected_credits": {
+            "count": "0",
+            "amount": "0.00"
+          }
+        }
+      },
+      {
+        "section_type": "other_products",
+        "title": "Otros productos incluidos en el estado de cuenta (inversiones)",
+        "data": {
+          "investments": [
+            {
+              "contract": "N/A",
+              "product": "N/A",
+              "annual_interest_rate": "N/A",
+              "gat_nominal": "N/A",
+              "gat_real": "N/A",
+              "total_commissions": "N/A",
+              "tax_status": "ANTES DE IMPUESTOS"
+            }
+          ],
+          "apartados": {
+            "total_apartados": "02",
+            "saldo_global": "$ 5,000.00"
+          }
+        }
+      },
+      {
+        "section_type": "transactions",
+        "title": "Detalle de Movimientos Realizados",
+        "data": {
+          "transactions": [
+            {
+              "date_oper": "21/JUN",
+              "date_liq": "23/JUN",
+              "description": "RETIRO CAJERO AUTOMATICO JUN21 11:25 BBVA 9340 FOLIO:8584",
+              "reference": "******6929",
+              "charges": "7,200.00",
+              "credits": "",
+              "balance_oper": "5,183.20",
+              "balance_liq": "12,383.20"
+            },
+            {
+              "date_oper": "24/JUN",
+              "date_liq": "24/JUN",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "9775061378",
+              "charges": "500.00",
+              "credits": "",
+              "balance_oper": "4,683.20",
+              "balance_liq": "4,683.20"
+            },
+            {
+              "date_oper": "26/JUN",
+              "date_liq": "26/JUN",
+              "description": "SPEI RECIBIDOSANTANDER 5292262PAGO ALMA RUTH CORONA HUERTA 00014811655024495195 20250626400140BET0000452922620 AS INTERMODAL SA DE CV",
+              "reference": "0160544179 014",
+              "charges": "",
+              "credits": "24,360.00",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "26/JUN",
+              "date_liq": "26/JUN",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "9955027492",
+              "charges": "4,000.00",
+              "credits": "",
+              "balance_oper": "25,043.20",
+              "balance_liq": "25,043.20"
+            },
+            {
+              "date_oper": "27/JUN",
+              "date_liq": "27/JUN",
+              "description": "RETIRO CAJERO AUTOMATICO JUN27 10:24 BBVA 9340 FOLIO:1557",
+              "reference": "******6929",
+              "charges": "12,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "27/JUN",
+              "date_liq": "27/JUN",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "0018961449",
+              "charges": "3,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "27/JUN",
+              "date_liq": "27/JUN",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "0035796705",
+              "charges": "300.00",
+              "credits": "",
+              "balance_oper": "9,743.20",
+              "balance_liq": "9,743.20"
+            },
+            {
+              "date_oper": "28/JUN",
+              "date_liq": "30/JUN",
+              "description": "RETIRO CAJERO AUTOMATICO JUN28 09:10 BBVA 6728 FOLIO:1767",
+              "reference": "******6929",
+              "charges": "1,700.00",
+              "credits": "",
+              "balance_oper": "8,043.20",
+              "balance_liq": "9,743.20"
+            },
+            {
+              "date_oper": "02/JUL",
+              "date_liq": "02/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1500027883 letra carro",
+              "reference": "0053895165",
+              "charges": "1,500.00",
+              "credits": "",
+              "balance_oper": "6,543.20",
+              "balance_liq": "6,543.20"
+            },
+            {
+              "date_oper": "03/JUL",
+              "date_liq": "03/JUL",
+              "description": "SPEI RECIBIDOSANTANDER 4039985PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250703400140BET0000440399850 AS INTERMODAL SA DE CV",
+              "reference": "0198888927 014",
+              "charges": "",
+              "credits": "24,360.00",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "03/JUL",
+              "date_liq": "03/JUL",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "0529581740",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "03/JUL",
+              "date_liq": "03/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL03 11:07 BBVA 4990 FOLIO:9573",
+              "reference": "******6929",
+              "charges": "7,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "03/JUL",
+              "date_liq": "03/JUL",
+              "description": "SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507030050050219 Jose Luis Aguilar",
+              "reference": "0050050219 137",
+              "charges": "2,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "03/JUL",
+              "date_liq": "03/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1503166940 xx",
+              "reference": "0036446594",
+              "charges": "2,500.00",
+              "credits": "",
+              "balance_oper": "18,403.20",
+              "balance_liq": "18,403.20"
+            },
+            {
+              "date_oper": "04/JUL",
+              "date_liq": "04/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL04 12:29 BBVA C516 FOLIO:3411",
+              "reference": "******6929",
+              "charges": "11,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "04/JUL",
+              "date_liq": "04/JUL",
+              "description": "PAGO TARJETA DE CREDITO CUENTA: BMOV",
+              "reference": "0628715706",
+              "charges": "634.27",
+              "credits": "",
+              "balance_oper": "6,768.93",
+              "balance_liq": "6,768.93"
+            },
+            {
+              "date_oper": "06/JUL",
+              "date_liq": "07/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1189291784 viaje",
+              "reference": "0072273083",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "06/JUL",
+              "date_liq": "07/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1500027883 Tatis",
+              "reference": "0076733790",
+              "charges": "535.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "06/JUL",
+              "date_liq": "07/JUL",
+              "description": "SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507070066119322 Jose Luis Aguilar",
+              "reference": "0066119322 137",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "4,233.93",
+              "balance_liq": "6,768.93"
+            },
+            {
+              "date_oper": "07/JUL",
+              "date_liq": "07/JUL",
+              "description": "PAGO DE NOMINA 0000300047226CP000101400",
+              "reference": "148247",
+              "charges": "",
+              "credits": "49,618.72",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "07/JUL",
+              "date_liq": "07/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1523845844 Transf a JOSE ROBE",
+              "reference": "0068200392",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "07/JUL",
+              "date_liq": "07/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL07 15:01 BBVA 4990 FOLIO:1760",
+              "reference": "******6929",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "07/JUL",
+              "date_liq": "07/JUL",
+              "description": "SPEI ENVIADO BANAMEX 0906250xx 00002385701804309013 MBAN01002507070069476101",
+              "reference": "0069476101 002",
+              "charges": "20,000.00",
+              "credits": "",
+              "balance_oper": "31,852.65",
+              "balance_liq": "31,852.65"
+            },
+            {
+              "date_oper": "08/JUL",
+              "date_liq": "08/JUL",
+              "description": "Luis Alberto Corona Huerta SPEI ENVIADO BANORTE 0906250xx 00004189143112330074 MBAN01002507080072879181",
+              "reference": "0072879181 072",
+              "charges": "23,000.00",
+              "credits": "",
+              "balance_oper": "8,852.65",
+              "balance_liq": "8,852.65"
+            },
+            {
+              "date_oper": "09/JUL",
+              "date_liq": "09/JUL",
+              "description": "Alma SPEI ENVIADO BANCOPPEL 0906250xx 00004169160884848251 MBAN01002507090076354176",
+              "reference": "0076354176 137",
+              "charges": "1,400.00",
+              "credits": "",
+              "balance_oper": "7,452.65",
+              "balance_liq": "7,452.65"
+            },
+            {
+              "date_oper": "10/JUL",
+              "date_liq": "10/JUL",
+              "description": "Jose Luis Aguilar SPEI RECIBIDOSANTANDER 6274788PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250710400140BET0000462747880 AS INTERMODAL SA DE CV",
+              "reference": "0134052632 014",
+              "charges": "",
+              "credits": "24,940.00",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "10/JUL",
+              "date_liq": "10/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL10 20:05 BBVA E934 FOLIO:6021",
+              "reference": "******6929",
+              "charges": "3,200.00",
+              "credits": "",
+              "balance_oper": "29,192.65",
+              "balance_liq": "29,192.65"
+            },
+            {
+              "date_oper": "11/JUL",
+              "date_liq": "11/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1189291784 xx",
+              "reference": "0078027605",
+              "charges": "600.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "11/JUL",
+              "date_liq": "11/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL11 21:00 BBVA 9340 FOLIO:8887",
+              "reference": "******6929",
+              "charges": "11,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "11/JUL",
+              "date_liq": "14/JUL",
+              "description": "RETIRO SIN TARJETA",
+              "reference": "******6929",
+              "charges": "1,000.00",
+              "credits": "",
+              "balance_oper": "16,592.65",
+              "balance_liq": "17,592.65"
+            },
+            {
+              "date_oper": "17/JUL",
+              "date_liq": "17/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL17 12:46 BBVA 9340 FOLIO:1908",
+              "reference": "******6929",
+              "charges": "1,200.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "17/JUL",
+              "date_liq": "17/JUL",
+              "description": "SPEI RECIBIDOSANTANDER 8409055PAGO AS ALMA RUTH CORONA HUERT 00014811655024495195 20250717400140BET0000484090550 AS INTERMODAL SA DE CV",
+              "reference": "0174950212 014",
+              "charges": "",
+              "credits": "110,490.00",
+              "balance_oper": "125,882.65",
+              "balance_liq": "125,882.65"
+            },
+            {
+              "date_oper": "18/JUL",
+              "date_liq": "18/JUL",
+              "description": "RETIRO CAJERO AUTOMATICO JUL18 10:23 BBVA 7690 FOLIO:3685",
+              "reference": "******6929",
+              "charges": "12,000.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "18/JUL",
+              "date_liq": "18/JUL",
+              "description": "SPEI ENVIADO BANAMEX 0906250xx 00002385701804309013 MBAN01002507180070127319 Luis Alberto Corona Huerta",
+              "reference": "0070127319 002",
+              "charges": "5,500.00",
+              "credits": "",
+              "balance_oper": "",
+              "balance_liq": ""
+            },
+            {
+              "date_oper": "18/JUL",
+              "date_liq": "18/JUL",
+              "description": "PAGO CUENTA DE TERCERO BNET 1500027883 xx",
+              "reference": "0049205837",
+              "charges": "2,000.00",
+              "credits": "",
+              "balance_oper": "106,382.65",
+              "balance_liq": "106,382.65"
+            }
+          ]
+        }
+      },
+      {
+        "section_type": "summary",
+        "title": "Total de Movimientos",
+        "data": {
+          "total_charges_amount": "139,769.27",
+          "total_charges_count": "30",
+          "total_credits_amount": "233,768.72",
+          "total_credits_count": "5"
+        }
+      },
+      {
+        "section_type": "footer",
+        "data": {
+          "gat_real_definition": "La GAT Real es el rendimiento que obtendría después de descontar la inflación estimada",
+          "bank_legal_name": "BBVA MEXICO, S.A., INSTITUCION DE BANCA MULTIPLE, GRUPO FINANCIERO BBVA MEXICO",
+          "bank_address": "Av. Paseo de la Reforma 510, Col. Juárez, Alcaldía Cuauhtémoc; C.P. 06600, Ciudad de México, México",
+          "bank_rfc": "BBA830831LJ2",
+          "contract_notice": "Le informamos que puede consultar, en cualquier momento, el contrato correspondiente a esta cuenta en nuestra página de internet https://www.bbva.mx, en el apartado del producto contratado."
+        }
+      }
+    ]
+  }
+}
